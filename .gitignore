@@ -1,0 +1,2 @@
+# meson 이 wrap-git 체크아웃에 기록하는 파일 (커밋 대상 아님)
+.meson-subproject-wrap-hash.txt
